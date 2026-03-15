@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#f4f7f7"
+    android:layout_marginTop="32dp">
+
+    <Button
+        android:id="@+id/btnAgregarLibro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Agregar libro"
+        android:background="@drawable/boton_verde"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textAllCaps="false"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerLibros"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"/>
+
+
+</LinearLayout>
